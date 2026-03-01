@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Baby Name Bloom | Instant Name Ideas for Parents</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero card">
+        <p class="eyebrow">Baby Name Bloom</p>
+        <h1>Instant baby name ideas, made for your family.</h1>
+        <p class="lead">
+          Tell us your preferences and watch new name ideas appear automatically every few seconds.
+        </p>
+
+        <form id="namePreferences" class="preferences" aria-label="Baby name preferences">
+          <label>
+            Baby's gender style
+            <select id="style" name="style">
+              <option value="girl">Girl</option>
+              <option value="boy">Boy</option>
+              <option value="neutral">Gender-neutral</option>
+            </select>
+          </label>
+
+          <label>
+            Name vibe
+            <select id="vibe" name="vibe">
+              <option value="classic">Classic</option>
+              <option value="modern">Modern</option>
+              <option value="nature">Nature-inspired</option>
+              <option value="spiritual">Spiritual</option>
+            </select>
+          </label>
+
+          <label>
+            Starts with (optional)
+            <input id="startsWith" name="startsWith" maxlength="1" placeholder="A-Z" />
+          </label>
+        </form>
+
+        <div class="actions">
+          <button id="refreshButton" type="button">Generate now</button>
+          <p class="helper">Auto-refreshes every 4 seconds.</p>
+        </div>
+      </section>
+
+      <section class="suggestions card" aria-live="polite" aria-atomic="true">
+        <h2>Fresh suggestions for you</h2>
+        <ul id="nameList"></ul>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
