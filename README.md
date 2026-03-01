@@ -1,2 +1,7 @@
 # Just4yousurpriseplanners
-Just 4 you is India No 1 surprise planners
+
+A simple landing page that automatically suggests baby names for parents based on style and vibe preferences.
+
+## Run locally
+
+Open `index.html` in your browser.
